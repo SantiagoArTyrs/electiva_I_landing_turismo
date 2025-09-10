@@ -1,0 +1,17 @@
+{% extends 'landing/base.html' %} {% block content %}
+<h1>Lugares Turísticos</h1>
+<div class="lugares">
+  <div>
+    <img src="{% static 'landing/img/playa.jpg' %}" alt="Playa" />
+    <p>Relájate en playas paradisíacas.</p>
+  </div>
+  <div>
+    <img src="{% static 'landing/img/montana.jpg' %}" alt="Montaña" />
+    <p>Explora montañas y senderos.</p>
+  </div>
+  <div>
+    <img src="{% static 'landing/img/ciudad.jpg' %}" alt="Ciudad" />
+    <p>Disfruta la cultura de ciudades vibrantes.</p>
+  </div>
+</div>
+{% endblock %}
